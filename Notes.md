@@ -3,3 +3,5 @@
 There is code for MISS and MINI-MISS, which are sound or speech synthesisers.
 
 [\<MON>DEC-DUMP.LISTING](https://github.com/PDP-10/imsss/blob/master/files/mon/dec-dump.listing.1) is a listing for the "TENEX 1.31" tape.  [\<RON>DEC-DUMP.LISTING](https://github.com/PDP-10/imsss/blob/master/files/ron/dec-dump.listing.1) is the listing for the "Subsys, etc" tape.
+
+\<SUBSYS>LOGO.SAV
